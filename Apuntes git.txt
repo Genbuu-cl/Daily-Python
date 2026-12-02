@@ -1,0 +1,14 @@
+conectar a github
+
+git branch -M main conecta a la rama main
+git remote add origin URL_DE_TU_REPOSITORIO conecta al repositorio de github
+git push -u origin main sube el archivo creado a github
+
+
+crear el repositorio y subirlo
+
+cd "ruta/de/tu/proyecto"
+git init inica el repositorio
+git status ve el estado del repositorio
+git add . añade todo el repositorio o cambios a este
+git commit -m "Primer commit" confirma los cambios
